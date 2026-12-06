@@ -2,22 +2,111 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LazVyachSite (LVS)</title>
     <style>
         body {
             background-color: #121212;
             color: #ffffff;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding-top: 80px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
         }
-        h1 { color: #4CAF50; }
-        a { color: #00bcd4; text-decoration: none; font-size: 18px; }
+
+        /* Карточка по центру экрана */
+        .card {
+            background-color: #1e1e1e;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+            max-width: 420px;
+            width: 90%;
+            text-align: center;
+            border: 1px solid #2c2c2c;
+        }
+
+        /* Круглый аватар-заглушка */
+        .avatar {
+            width: 90px;
+            height: 90px;
+            background-color: #4CAF50;
+            color: #121212;
+            font-size: 32px;
+            font-weight: bold;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+        }
+
+        h1 {
+            color: #4CAF50;
+            margin: 0 0 10px;
+            font-size: 26px;
+        }
+
+        .subtitle {
+            color: #aaaaaa;
+            margin: 0 0 25px;
+            font-size: 16px;
+        }
+
+        /* Блок со значками навыков */
+        .tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .tag {
+            background-color: #2a2a2a;
+            color: #e0e0e0;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        /* Стилизация ссылки под кнопку */
+        .btn {
+            display: inline-block;
+            background-color: #00bcd4;
+            color: #121212;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        /* Эффект при наведении мыши */
+        .btn:hover {
+            background-color: #00acc1;
+            transform: translateY(-2px);
+        }
     </style>
 </head>
 <body>
-    <h1>Hi! This is LazVyachSite (LVS)</h1>
-    <p>Sergeyevsky Central</p>
-    <a href="https://github.com">My profile on GitHub</a>
+
+    <div class="card">
+        <div class="avatar">LVS</div>
+        <h1>Hi! This is LazVyachSite (LVS)</h1>
+        <p class="subtitle">Sergeyevsky Central</p>
+
+        <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">GitHub</span>
+        </div>
+
+        <a href="https://github.com" target="_blank" class="btn">My profile on GitHub</a>
+    </div>
+
 </body>
 </html>
