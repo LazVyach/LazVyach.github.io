@@ -1,1 +1,1 @@
-# 🚀Ссылка на сайт: [https://lazvyach.github.io/]
+# 🚀Ссылка на сайт: https://lazvyach.github.io/
